@@ -1,0 +1,119 @@
+{
+ "settings": {
+  "name": "Tokoku Kriya",
+  "tagline": "Kerajinan tangan pilihan dari pengrajin lokal",
+  "whatsapp": "6281234567890",
+  "address": "Jl. Contoh No. 12, Yogyakarta (contoh)",
+  "hours": "Senin - Sabtu, 09.00 - 17.00 WIB"
+ },
+ "products": [
+  {
+   "id": 1,
+   "name": "Tas Anyaman Rotan Natural",
+   "cat": "Rotan",
+   "price": 185000,
+   "status": "ready",
+   "shape": "bag",
+   "stock": 8
+  },
+  {
+   "id": 2,
+   "name": "Keranjang Laundry Rotan",
+   "cat": "Rotan",
+   "price": 149000,
+   "status": "ready",
+   "shape": "basket",
+   "stock": 5
+  },
+  {
+   "id": 3,
+   "name": "Vas Keramik Tanah Liat",
+   "cat": "Keramik",
+   "price": 95000,
+   "status": "ready",
+   "shape": "vase",
+   "stock": 3
+  },
+  {
+   "id": 4,
+   "name": "Set Mug Keramik (2 pcs)",
+   "cat": "Keramik",
+   "price": 128000,
+   "status": "po",
+   "shape": "mug",
+   "stock": null
+  },
+  {
+   "id": 5,
+   "name": "Piring Keramik Glasir Hijau",
+   "cat": "Keramik",
+   "price": 72000,
+   "status": "ready",
+   "shape": "plate",
+   "stock": 12
+  },
+  {
+   "id": 6,
+   "name": "Rak Dinding Kayu Custom",
+   "cat": "Kayu",
+   "price": 260000,
+   "status": "po",
+   "shape": "shelf",
+   "stock": null
+  },
+  {
+   "id": 7,
+   "name": "Wayang Kayu Hiasan Dinding",
+   "cat": "Kayu",
+   "price": 175000,
+   "status": "po",
+   "shape": "mask",
+   "stock": null
+  },
+  {
+   "id": 8,
+   "name": "Talenan Kayu Jati",
+   "cat": "Kayu",
+   "price": 89000,
+   "status": "ready",
+   "shape": "board",
+   "stock": 0
+  },
+  {
+   "id": 9,
+   "name": "Kain Tenun Ikat 2 m",
+   "cat": "Tenun",
+   "price": 320000,
+   "status": "ready",
+   "shape": "cloth",
+   "stock": 4
+  },
+  {
+   "id": 10,
+   "name": "Hiasan Dinding Makrame",
+   "cat": "Tenun",
+   "price": 110000,
+   "status": "ready",
+   "shape": "macrame",
+   "stock": 6
+  },
+  {
+   "id": 11,
+   "name": "Totebag Kanvas Minimalis",
+   "cat": "Tenun",
+   "price": 65000,
+   "status": "ready",
+   "shape": "tote",
+   "stock": 20
+  },
+  {
+   "id": 12,
+   "name": "Tatakan Gelas Rotan (6 pcs)",
+   "cat": "Rotan",
+   "price": 45000,
+   "status": "ready",
+   "shape": "coaster",
+   "stock": 2
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+backend:
+  name: git-gateway
+  branch: main   # ganti jika cabang utama repo Anda bukan "main"
+
+publish_mode: simple
+media_folder: images
+public_folder: /images
+
+collections:
+  - name: toko
+    label: Toko
+    files:
+      - name: data
+        label: Produk dan data toko
+        file: products.json
+        format: json
+        fields:
+          - label: Data toko
+            name: settings
+            widget: object
+            fields:
+              - { label: Nama toko, name: name, widget: string }
+              - { label: Slogan, name: tagline, widget: string }
+              - { label: Nomor WhatsApp (format 628..., tanpa + dan spasi), name: whatsapp, widget: string }
+              - { label: Alamat, name: address, widget: string }
+              - { label: Jam buka, name: hours, widget: string }
+          - label: Produk
+            name: products
+            widget: list
+            summary: "{{fields.name}} | stok: {{fields.stock}}"
+            fields:
+              - { label: Nama produk, name: name, widget: string }
+              - { label: Kategori, name: cat, widget: string }
+              - { label: Harga (Rp), name: price, widget: number, value_type: int, min: 0 }
+              - { label: Stok (kosongkan = tanpa batas, 0 = otomatis Stok habis), name: stock, widget: number, value_type: int, min: 0, required: false }
+              - label: Status
+                name: status
+                widget: select
+                default: ready
+                options:
+                  - { label: Tersedia, value: ready }
+                  - { label: Pre-Order, value: po }
+              - label: Ilustrasi
+                name: shape
+                widget: select
+                default: bag
+                options: [bag, basket, vase, mug, plate, shelf, mask, board, cloth, macrame, tote, coaster]
